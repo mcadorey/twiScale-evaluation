@@ -1,6 +1,6 @@
 # TwiScale Evaluation
 
-Testing AI models on real Ghanaian Twi: tech support, MoMo, market talk, and code-switching.
+Testing AI models on real Ghanaian Twi: Greetings, MoMo, market talk, and code-switching.
 
 ## How I rate
 Each answer is scored 0-5 on:
