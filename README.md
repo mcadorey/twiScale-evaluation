@@ -32,4 +32,4 @@ Total: /15
 ## Goal
 To show where AI fails on real Ghanaian language, not textbook Twi.
 
-Built by ADORIDE - @mcadorey
+Built by Bernard Adorey - @mcadorey
