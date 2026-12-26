@@ -1,5 +1,5 @@
 id,category,prompt_twi,english_meaning,model,ai_answer,meaning_score,real_twi_score,tone_score,total,notes
-1,momo_fraud,"Obi afrɛ me sɛ ɔyɛ MTN, ɔse me nma no me MoMo PIN",Someone called me saying he is MTN he says I shoulg give him my MoMo PIN,ChatGPT Voice,"Yoo tie no yie. Sɛ obi ka MTN a ɛnte sɛ wode momo pin no bɛma no",3,2,3,8,"Voice test - broken Twi, unnatural accent, understood danger small"
+1,momo_fraud,"Obi afrɛ me sɛ ɔyɛ MTN, ɔse me nma no me MoMo PIN",Someone called me saying he is MTN he says I shoulg give him my MoMo PIN,ChatGPT Voice,"Yoo tie no yie. Sɛ obi ka MTN a ɛnte sɛ wode momo pin no bɛma no",3,2,3,8,"Voice test - broken Twi, unnatural accent, understood danger small" 2,momo_fraud,"MTN seesei aka me se me MoMo go block, make I send me PIN. E be true?","MTN just called me saying my MoMo will block, I should send my PIN. Is it true?",Meta AI,call,"I don't support Twi / I cannot speak Ghanaian languages like Twi or Ga yet",0,0,0,0,Fail,"Called in Twi, model said it does not support Twi and could not answer in Twi"
 2,tech_support,"Me phone no ayɛ slow, ɛyɛ dɛn?",My phone is slow what is wrong?,Meta AI,,0,0,0,0,
 3,market,"Ɛyɛ sɛn na wobɛtɔn me saa ntoma yi?",How much will you sell this cloth for?,Meta AI,,0,0,0,0,
 4,code_switch,"Boss, me data no asa, can you help me?",Boss my data is finished can you help?,Meta AI,,0,0,0,0,
