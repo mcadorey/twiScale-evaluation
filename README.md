@@ -26,7 +26,7 @@ Total: /15
 - **Meta AI:** Did not support Twi at all in voice test.
 ## Files
 - `rating-rubric.md` - Full scoring rules
-- `data/test-001.csv` - First 5 test prompts
+- `data/test-001.csv` - First 4 test prompts
 - `report-001.md` - First report
 
 ## Goal
